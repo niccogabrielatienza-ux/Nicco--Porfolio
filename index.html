@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nicco Atienza | Professional Portfolio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f8fb;color:#17202a;line-height:1.6}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #e5eaf0;z-index:10}
+.nav{max-width:1100px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:21px;color:#1595c2}
+nav a{margin-left:20px;text-decoration:none;color:#44515c;font-size:14px}
+.hero{background:linear-gradient(135deg,#0d779e,#20a8cf);color:white}
+.hero-inner{max-width:1100px;margin:auto;padding:90px 22px;display:grid;grid-template-columns:1.5fr 1fr;gap:45px;align-items:center}
+.badge{display:inline-block;background:rgba(255,255,255,.16);padding:7px 12px;border-radius:20px;font-size:13px;margin-bottom:16px}
+h1{font-size:54px;line-height:1.05;margin-bottom:12px}
+.hero h2{font-size:23px;font-weight:500;margin-bottom:20px}
+.hero p{max-width:680px;color:#e8f7fc}
+.btn{display:inline-block;margin-top:25px;background:white;color:#08769c;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:700}
+.resume-card{background:white;padding:12px;border-radius:16px;box-shadow:0 18px 45px rgba(0,0,0,.18)}
+.resume-card img{width:100%;display:block;border-radius:10px}
+section{max-width:1100px;margin:auto;padding:70px 22px}
+.section-title{font-size:30px;margin-bottom:28px;color:#0b789f}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:white;border:1px solid #e4ebf0;border-radius:14px;padding:25px;box-shadow:0 5px 18px rgba(20,40,60,.05)}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{background:#e9f7fb;color:#08769c;border-radius:30px;padding:9px 14px;font-size:14px;font-weight:600}
+.timeline{border-left:3px solid #20a8cf;padding-left:24px}
+.job{margin-bottom:30px}
+.job h3{font-size:19px}
+.date{color:#0b8db7;font-weight:700;font-size:14px}
+.job p{color:#596670;margin-top:7px}
+.education{font-size:18px}
+.contact{background:#172d3a;color:white;max-width:none}
+.contact-inner{max-width:1100px;margin:auto;padding:65px 22px}
+.contact a{color:#8edcf3}
+footer{text-align:center;padding:24px;color:#71808a;background:#fff;font-size:13px}
+@media(max-width:760px){
+ .hero-inner,.about{grid-template-columns:1fr}
+ h1{font-size:42px}
+ nav a{margin-left:9px}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav">
+    <div class="logo">Nicco Atienza</div>
+    <div>
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="badge">Professional Portfolio</span>
+      <h1>Nicco Atienza</h1>
+      <h2>Customer Service Representative</h2>
+      <p>Customer service professional with experience in sales, healthcare support, technical troubleshooting, customer retention, data entry, and outbound sales.</p>
+      <a class="btn" href="#contact">Get In Touch</a>
+    </div>
+    <div class="resume-card"><img src="resume.png" alt="Nicco Atienza Resume"></div>
+  </div>
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about">
+    <div class="card">
+      <p>Customer service representative with expertise in delivering empathetic support and ensuring customer retention through effective verbal communication and technical troubleshooting. Proficient in multitasking and data entry while maintaining compliance and service quality.</p>
+    </div>
+    <div class="card">
+      <p>Focused on enhancing customer satisfaction, building strong customer relationships, resolving concerns efficiently, and supporting sales goals through clear communication and quality service.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="section-title">Work Experience</h2>
+  <div class="card timeline">
+    <div class="job"><div class="date">Jan 2018 — Dec 2018</div><h3>Service Crew — McDonalds San Juan</h3><p>San Juan, Batangas · Processed customer payments accurately using various transaction methods and supported reliable service during busy shifts.</p></div>
+    <div class="job"><div class="date">Mar 2019 — Dec 2021</div><h3>Distributor — Alliance in Motion Global</h3><p>Ortigas, Pasig City · Monitored product quality and verified authenticity to support customer trust and brand credibility.</p></div>
+    <div class="job"><div class="date">Jan 2022 — Jul 2023</div><h3>Outbound Telco Sales Account — Teleperformance</h3><p>Greenfield Edsa · Conducted outbound calls, promoted telco products and services, achieved sales targets, and built customer relationships.</p></div>
+    <div class="job"><div class="date">Aug 2023 — Jan 2025</div><h3>Customer Service Representative — Healthcare, Sagility</h3><p>Bridgetowne QC · Resolved billing discrepancies and facilitated clear communication between patients and healthcare providers.</p></div>
+    <div class="job"><div class="date">Feb 2025 — Jan 2026</div><h3>Customer Sales Representative — FusionCx</h3><p>Shaw 500 Mandaluyong · Processed customer transactions efficiently and supported accurate order fulfillment and operational flow.</p></div>
+    <div class="job"><div class="date">Jan 2026 — Present</div><h3>Outbound Sales Representative — Concentrix</h3><p>Engine Matrix, Makati · Conduct outbound calls, promote products and services, build customer relationships, achieve sales targets, and maintain a positive customer experience.</p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Core Skills</h2>
+  <div class="card skills">
+    <span class="skill">Product Knowledge</span><span class="skill">Empathy</span><span class="skill">Data Entry</span>
+    <span class="skill">Technical Troubleshooting</span><span class="skill">Sales Techniques</span><span class="skill">Multitasking</span>
+    <span class="skill">Compliance Awareness</span><span class="skill">Verbal Communication</span><span class="skill">Customer Retention</span>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Education</h2>
+  <div class="card education">
+    <strong>Hotel and Restaurant Management</strong><br>
+    Batangas Eastern Colleges · San Juan, Batangas<br>
+    <small>Jul 2016 — Jun 2018</small>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="contact-inner">
+    <h2 class="section-title" style="color:#8edcf3">Let's Connect</h2>
+    <p>Phone: <a href="tel:+639691912499">+63 969 191 2499</a></p>
+    <p>Email: <a href="mailto:atienzanic03@gmail.com">atienzanic03@gmail.com</a></p>
+    <p style="margin-top:18px">References available upon request.</p>
+  </div>
+</section>
+
+<footer>© 2026 Nicco Atienza · Professional Portfolio</footer>
+</body>
+</html>
